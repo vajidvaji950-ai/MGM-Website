@@ -1,0 +1,44 @@
+.category-box {
+    background-color: #eaf7ef;
+    
+    border-radius: 15px;
+    padding: 15px;
+    transition: transform 0.3s;
+    text-align: center;
+}
+.category-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+.category-box img {
+    width: 100%;
+    max-width: 100px;
+    height: auto;
+}
+.category-text {
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-top: 10px;
+}
+#sideCart {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.9);
+    width: 90%; 
+    max-width: 350px;
+    background: white;
+    border-radius: 20px;
+    z-index: 9999;
+    visibility: hidden;
+    opacity: 0;
+    transition: 0.3s ease-in-out;
+}
+
+#sideCart.active {
+    visibility: visible;
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+
